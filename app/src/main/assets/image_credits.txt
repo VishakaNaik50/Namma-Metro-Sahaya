@@ -1,0 +1,60 @@
+Real photo credits for Namma Metro Sahaya
+
+The app stores these images locally for offline use. Sources are Wikimedia Commons.
+
+real_station_entry.jpg
+Source: https://commons.wikimedia.org/wiki/File:Nadaprabhu_Kempegowda_Stn.,_Majestic_metro_station_(Jan_%2725).jpg
+License: See Wikimedia Commons file page.
+
+real_token.jpg
+Source: https://commons.wikimedia.org/wiki/File:Bangalore_Metro_Ticket(Token)-View1.jpg
+Author: Arjuna Rao Chavala
+License: Creative Commons Attribution-ShareAlike / GNU FDL, see file page.
+
+real_platform.jpg
+Source: https://commons.wikimedia.org/wiki/File:Majestic_Metro_(Platform).jpg
+Author: Chaitanya
+License: Creative Commons Attribution-ShareAlike 4.0 International.
+
+real_train.jpg
+Source: https://commons.wikimedia.org/wiki/File:Namma_metro.jpg
+Author: Fly2Blue
+License: CC0 1.0 Universal Public Domain Dedication.
+
+real_exit_gate.jpg
+Source: https://commons.wikimedia.org/wiki/File:Namma_Metro_%E2%80%93_Majestic_1.jpg
+License: See Wikimedia Commons file page.
+
+Station-specific photos
+
+station_baiyappanahalli.jpg
+Source: https://commons.wikimedia.org/wiki/File:Baiyappanahalli_metro_station.jpg
+Author: Sam2905 / Sameer2905
+License: Creative Commons Attribution-ShareAlike 4.0 International.
+
+station_indiranagar.jpg
+Source: https://commons.wikimedia.org/wiki/File:Indiranagar_Metro_Station.jpg
+Author: Sahilrathod
+License: Creative Commons Attribution-ShareAlike 4.0 International.
+
+station_mg_road.jpg
+Source: https://commons.wikimedia.org/wiki/File:MG_Road_Metro_Station.jpg
+Author: Shyamal
+License: CC0 1.0 Universal Public Domain Dedication.
+
+station_cubbon_park.jpg
+Source: https://commons.wikimedia.org/wiki/File:Cubbon_Park_Metro_station_interior.jpg
+Author: Wilhelm Tell DCCXLVI
+License: See Wikimedia Commons file page.
+
+station_vijayanagar.jpg
+Source: https://commons.wikimedia.org/wiki/File:Vijayanagar_Metro_Station.jpg
+Author: Sam2905 / Sameer2905
+License: Creative Commons Attribution-ShareAlike 4.0 International.
+
+station_lalbagh.jpg
+Source: https://commons.wikimedia.org/wiki/File:Lalbagh_metro_station,_Bangalore_(2025)_01.jpg
+Author: Gpkp
+License: Creative Commons Attribution-ShareAlike 4.0 International.
+
+Photos not yet downloaded because Wikimedia rate-limited bulk downloads during this build can be added later by placing a drawable with the station image name from metro_data.json. Current app uses licensed local fallback images for those stations.

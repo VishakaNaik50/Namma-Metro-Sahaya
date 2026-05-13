@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NammaMetroSahaya" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/metro_purple</item>
+        <item name="colorSecondary">@color/metro_green</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/metro_purple</item>
+        <item name="android:navigationBarColor">@color/surface_warm</item>
+    </style>
+</resources>

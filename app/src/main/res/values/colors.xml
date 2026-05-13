@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="metro_purple">#6A1B9A</color>
+    <color name="metro_green">#2E7D32</color>
+    <color name="metro_yellow">#F9A825</color>
+    <color name="metro_blue">#1565C0</color>
+    <color name="surface_warm">#FFFDF7</color>
+    <color name="surface_soft">#F3F0FA</color>
+    <color name="surface_mint">#EAF7EF</color>
+    <color name="surface_gold">#FFF6D7</color>
+    <color name="text_primary">#1D1B20</color>
+    <color name="text_secondary">#514B5B</color>
+    <color name="error_red">#B3261E</color>
+</resources>

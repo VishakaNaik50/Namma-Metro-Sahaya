@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1200" viewBox="0 0 2200 1200">
+  <defs>
+    <style>
+      .bg{fill:#fff}.box{fill:#F8FDFF;stroke:#1D2B36;stroke-width:3;rx:12}.start{fill:#fff;stroke:#1D2B36;stroke-width:3}.decision{fill:#fff;stroke:#1D2B36;stroke-width:3}.text{font-family:Arial,sans-serif;font-size:28px;font-weight:600;fill:#111}.small{font-family:Arial,sans-serif;font-size:23px;font-weight:600;fill:#111}.arrow{stroke:#B86B3E;stroke-width:3;fill:none;marker-end:url(#arrow)}.label{font-family:Arial,sans-serif;font-size:21px;font-weight:700;fill:#111}
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#B86B3E"/></marker>
+  </defs>
+  <rect class="bg" width="2200" height="1200"/>
+  <rect x="6" y="6" width="2188" height="1188" fill="none" stroke="#000" stroke-width="4"/>
+
+  <ellipse class="start" cx="145" cy="120" rx="120" ry="42"/><text class="small" x="145" y="128" text-anchor="middle">Open App</text>
+  <rect class="box" x="330" y="84" width="220" height="72"/><text class="small" x="440" y="128" text-anchor="middle">Splash</text>
+  <rect class="box" x="625" y="84" width="240" height="72"/><text class="small" x="745" y="128" text-anchor="middle">Home Page</text>
+  <polygon class="decision" points="1015,55 1165,120 1015,185 865,120"/><text class="small" x="1015" y="114" text-anchor="middle">Select</text><text class="small" x="1015" y="140" text-anchor="middle">Language?</text>
+  <rect class="box" x="1235" y="35" width="240" height="72"/><text class="small" x="1355" y="79" text-anchor="middle">Kannada UI</text>
+  <rect class="box" x="1235" y="145" width="240" height="72"/><text class="small" x="1355" y="189" text-anchor="middle">English UI</text>
+
+  <rect class="box" x="1540" y="84" width="250" height="72"/><text class="small" x="1665" y="128" text-anchor="middle">From Station</text>
+  <rect class="box" x="1850" y="84" width="250" height="72"/><text class="small" x="1975" y="128" text-anchor="middle">To Station</text>
+
+  <rect class="box" x="930" y="285" width="260" height="72"/><text class="small" x="1060" y="329" text-anchor="middle">Find Route</text>
+  <polygon class="decision" points="1060,420 1210,495 1060,570 910,495"/><text class="small" x="1060" y="489" text-anchor="middle">Valid</text><text class="small" x="1060" y="515" text-anchor="middle">Stations?</text>
+  <rect class="box" x="620" y="459" width="240" height="72"/><text class="small" x="740" y="503" text-anchor="middle">Show Error</text>
+  <rect class="box" x="1320" y="459" width="270" height="72"/><text class="small" x="1455" y="489" text-anchor="middle">Load Offline</text><text class="small" x="1455" y="515" text-anchor="middle">JSON Data</text>
+  <rect class="box" x="1660" y="459" width="270" height="72"/><text class="small" x="1795" y="489" text-anchor="middle">Find Route</text><text class="small" x="1795" y="515" text-anchor="middle">Using BFS</text>
+  <polygon class="decision" points="1795,610 1945,685 1795,760 1645,685"/><text class="small" x="1795" y="693" text-anchor="middle">Route Found?</text>
+  <rect class="box" x="1320" y="649" width="270" height="72"/><text class="small" x="1455" y="679" text-anchor="middle">Show Route</text><text class="small" x="1455" y="705" text-anchor="middle">Not Found</text>
+
+  <rect class="box" x="850" y="810" width="300" height="78"/><text class="small" x="1000" y="841" text-anchor="middle">Route Result</text><text class="small" x="1000" y="867" text-anchor="middle">Fare + Time</text>
+  <rect class="box" x="1210" y="810" width="300" height="78"/><text class="small" x="1360" y="841" text-anchor="middle">Line Color</text><text class="small" x="1360" y="867" text-anchor="middle">Interchange Alert</text>
+  <rect class="box" x="1570" y="810" width="300" height="78"/><text class="small" x="1720" y="841" text-anchor="middle">Platform Direction</text><text class="small" x="1720" y="867" text-anchor="middle">Wrong Train Warning</text>
+
+  <rect class="box" x="80" y="950" width="280" height="78"/><text class="small" x="220" y="981" text-anchor="middle">Visual Step</text><text class="small" x="220" y="1007" text-anchor="middle">Guide Photos</text>
+  <rect class="box" x="420" y="950" width="280" height="78"/><text class="small" x="560" y="981" text-anchor="middle">Enter → Ticket</text><text class="small" x="560" y="1007" text-anchor="middle">Platform → Board</text>
+  <rect class="box" x="760" y="950" width="280" height="78"/><text class="small" x="900" y="981" text-anchor="middle">Change Train</text><text class="small" x="900" y="1007" text-anchor="middle">if Needed</text>
+  <rect class="box" x="1100" y="950" width="280" height="78"/><text class="small" x="1240" y="981" text-anchor="middle">Exit Finder</text><text class="small" x="1240" y="1007" text-anchor="middle">Gate + Landmark</text>
+  <rect class="box" x="1440" y="950" width="280" height="78"/><text class="small" x="1580" y="981" text-anchor="middle">Map / QR Help</text><text class="small" x="1580" y="1007" text-anchor="middle">Emergency</text>
+  <rect class="box" x="1780" y="950" width="280" height="78"/><text class="small" x="1920" y="981" text-anchor="middle">Favorites</text><text class="small" x="1920" y="1007" text-anchor="middle">Accessibility</text>
+  <ellipse class="start" cx="1920" cy="1110" rx="130" ry="42"/><text class="small" x="1920" y="1118" text-anchor="middle">End Journey</text>
+
+  <path class="arrow" d="M265 120 L330 120"/><path class="arrow" d="M550 120 L625 120"/><path class="arrow" d="M865 120 L865 120"/><path class="arrow" d="M865 120 L865 120"/><path class="arrow" d="M865 120 L865 120"/><path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/><path class="arrow" d="M865 120 L865 120"/><path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L865 120"/>
+  <path class="arrow" d="M865 120 L1015 120"/>
+  <path class="arrow" d="M1165 120 L1235 72"/><text class="label" x="1188" y="87">Kannada</text>
+  <path class="arrow" d="M1165 120 L1235 182"/><text class="label" x="1188" y="172">English</text>
+  <path class="arrow" d="M1475 72 L1540 120"/><path class="arrow" d="M1475 182 L1540 120"/><path class="arrow" d="M1790 120 L1850 120"/>
+  <path class="arrow" d="M1975 156 C1975 250 1060 235 1060 285"/>
+  <path class="arrow" d="M1060 357 L1060 420"/>
+  <path class="arrow" d="M910 495 L860 495"/><text class="label" x="875" y="474">No</text><path class="arrow" d="M740 459 C740 250 745 220 745 156"/>
+  <path class="arrow" d="M1210 495 L1320 495"/><text class="label" x="1240" y="474">Yes</text><path class="arrow" d="M1590 495 L1660 495"/><path class="arrow" d="M1795 531 L1795 610"/>
+  <path class="arrow" d="M1645 685 L1590 685"/><text class="label" x="1602" y="664">No</text><path class="arrow" d="M1455 649 C1455 260 745 230 745 156"/>
+  <path class="arrow" d="M1795 760 C1795 805 1000 770 1000 810"/><text class="label" x="1818" y="790">Yes</text>
+  <path class="arrow" d="M1150 849 L1210 849"/><path class="arrow" d="M1510 849 L1570 849"/>
+  <path class="arrow" d="M1720 888 C1720 930 220 910 220 950"/><path class="arrow" d="M360 989 L420 989"/><path class="arrow" d="M700 989 L760 989"/><path class="arrow" d="M1040 989 L1100 989"/><path class="arrow" d="M1380 989 L1440 989"/><path class="arrow" d="M1720 989 L1780 989"/><path class="arrow" d="M1920 1028 L1920 1068"/>
+</svg>

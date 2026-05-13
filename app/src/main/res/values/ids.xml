@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="backButton" type="id" />
+    <item name="englishButton" type="id" />
+    <item name="kannadaButton" type="id" />
+</resources>

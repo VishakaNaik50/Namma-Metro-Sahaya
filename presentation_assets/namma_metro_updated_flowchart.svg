@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="3000" viewBox="0 0 2200 3000">
+  <defs>
+    <style>
+      .title{font-family:Arial,sans-serif;font-size:54px;font-weight:700;fill:#1D1B20}.box{fill:#fff;stroke:#6A1B9A;stroke-width:3;rx:18}.decision{fill:#FFF8E1;stroke:#F9A825;stroke-width:3}.result{fill:#F3F0FA;stroke:#6A1B9A;stroke-width:3;rx:18}.feature{fill:#E9F5EC;stroke:#2E7D32;stroke-width:3;rx:18}.text{font-family:Arial,sans-serif;font-size:28px;font-weight:600;fill:#1D1B20}.small{font-family:Arial,sans-serif;font-size:24px;font-weight:600;fill:#1D1B20}.arrow{stroke:#514B5B;stroke-width:3;fill:none;marker-end:url(#arrow)}.yes{font-family:Arial,sans-serif;font-size:22px;font-weight:700;fill:#2E7D32}.no{font-family:Arial,sans-serif;font-size:22px;font-weight:700;fill:#B3261E}
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10z" fill="#514B5B"/></marker>
+  </defs>
+  <rect width="2200" height="3000" fill="#FFFDF7"/>
+  <text class="title" x="1100" y="70" text-anchor="middle">Namma Metro Sahaya - Flow Chart</text>
+
+  <g id="main">
+    <rect class="box" x="850" y="125" width="500" height="76"/><text class="text" x="1100" y="172" text-anchor="middle">Start App</text>
+    <rect class="box" x="850" y="240" width="500" height="76"/><text class="text" x="1100" y="287" text-anchor="middle">Splash Screen</text>
+    <rect class="box" x="850" y="355" width="500" height="76"/><text class="text" x="1100" y="402" text-anchor="middle">Home Screen</text>
+    <rect class="box" x="780" y="470" width="640" height="92"/><text class="small" x="1100" y="507" text-anchor="middle">Select Language</text><text class="small" x="1100" y="537" text-anchor="middle">Kannada / English</text>
+    <rect class="box" x="780" y="605" width="640" height="76"/><text class="text" x="1100" y="652" text-anchor="middle">Enter From Station</text>
+    <rect class="box" x="780" y="720" width="640" height="76"/><text class="text" x="1100" y="767" text-anchor="middle">Enter To Station</text>
+    <rect class="box" x="780" y="835" width="640" height="76"/><text class="text" x="1100" y="882" text-anchor="middle">Click Find Route</text>
+    <polygon class="decision" points="1100,960 1400,1045 1100,1130 800,1045"/><text class="text" x="1100" y="1038" text-anchor="middle">Valid Stations?</text>
+    <rect class="box" x="1490" y="1005" width="430" height="76"/><text class="text" x="1705" y="1052" text-anchor="middle">Show Error Message</text>
+    <rect class="box" x="780" y="1195" width="640" height="76"/><text class="text" x="1100" y="1242" text-anchor="middle">Load Offline JSON Data</text>
+    <rect class="box" x="760" y="1310" width="680" height="104"/><text class="small" x="1100" y="1347" text-anchor="middle">Create Metro Graph</text><text class="small" x="1100" y="1377" text-anchor="middle">Stations = Nodes</text><text class="small" x="1100" y="1407" text-anchor="middle">Connections = Edges</text>
+    <rect class="box" x="760" y="1455" width="680" height="92"/><text class="small" x="1100" y="1493" text-anchor="middle">Find Shortest Route</text><text class="small" x="1100" y="1524" text-anchor="middle">Using BFS Algorithm</text>
+    <polygon class="decision" points="1100,1595 1400,1680 1100,1765 800,1680"/><text class="text" x="1100" y="1673" text-anchor="middle">Route Found?</text>
+    <rect class="box" x="1490" y="1640" width="430" height="76"/><text class="text" x="1705" y="1687" text-anchor="middle">Show Route Not Found</text>
+    <rect class="result" x="780" y="1830" width="640" height="88"/><text class="text" x="1100" y="1884" text-anchor="middle">Route Result Screen</text>
+  </g>
+
+  <g id="routefeatures">
+    <rect class="result" x="70" y="2000" width="360" height="86"/><text class="small" x="250" y="2034" text-anchor="middle">Show Fare, Time</text><text class="small" x="250" y="2064" text-anchor="middle">and Stations</text>
+    <rect class="result" x="480" y="2000" width="360" height="86"/><text class="small" x="660" y="2034" text-anchor="middle">Show Line Color</text><text class="small" x="660" y="2064" text-anchor="middle">Purple / Green / Yellow</text>
+    <rect class="result" x="890" y="2000" width="360" height="86"/><text class="small" x="1070" y="2034" text-anchor="middle">Highlight Interchange</text><text class="small" x="1070" y="2064" text-anchor="middle">Majestic / RV Road</text>
+    <rect class="result" x="1300" y="2000" width="360" height="86"/><text class="small" x="1480" y="2034" text-anchor="middle">Platform Direction</text><text class="small" x="1480" y="2064" text-anchor="middle">Wrong Train Warning</text>
+    <rect class="result" x="1710" y="2000" width="360" height="86"/><text class="small" x="1890" y="2034" text-anchor="middle">Nearby Places</text><text class="small" x="1890" y="2064" text-anchor="middle">Save Favorite</text>
+  </g>
+
+  <g id="guide">
+    <rect class="feature" x="80" y="2190" width="420" height="76"/><text class="small" x="290" y="2237" text-anchor="middle">Open Step-by-Step Guide</text>
+    <rect class="feature" x="80" y="2300" width="420" height="76"/><text class="small" x="290" y="2347" text-anchor="middle">Enter Station</text>
+    <rect class="feature" x="80" y="2410" width="420" height="76"/><text class="small" x="290" y="2457" text-anchor="middle">Buy Ticket / Token</text>
+    <rect class="feature" x="560" y="2190" width="420" height="76"/><text class="small" x="770" y="2237" text-anchor="middle">Go to Correct Platform</text>
+    <rect class="feature" x="560" y="2300" width="420" height="76"/><text class="small" x="770" y="2347" text-anchor="middle">Board Correct Train</text>
+    <rect class="feature" x="560" y="2410" width="420" height="76"/><text class="small" x="770" y="2457" text-anchor="middle">Change Train if Needed</text>
+    <rect class="feature" x="1040" y="2190" width="420" height="76"/><text class="small" x="1250" y="2237" text-anchor="middle">Get Down at Destination</text>
+    <rect class="feature" x="1040" y="2300" width="420" height="76"/><text class="small" x="1250" y="2347" text-anchor="middle">Exit Correct Gate</text>
+    <rect class="feature" x="1040" y="2410" width="420" height="76"/><text class="small" x="1250" y="2457" text-anchor="middle">End Journey</text>
+  </g>
+
+  <g id="homefeatures">
+    <rect class="feature" x="1560" y="2190" width="520" height="76"/><text class="small" x="1820" y="2237" text-anchor="middle">Open Exit Finder</text>
+    <rect class="feature" x="1560" y="2300" width="520" height="76"/><text class="small" x="1820" y="2332" text-anchor="middle">Select Station → Show Gate</text><text class="small" x="1820" y="2360" text-anchor="middle">Number and Landmark</text>
+    <rect class="feature" x="1560" y="2410" width="520" height="76"/><text class="small" x="1820" y="2457" text-anchor="middle">Landmark Search</text>
+    <rect class="feature" x="1560" y="2520" width="520" height="76"/><text class="small" x="1820" y="2567" text-anchor="middle">Offline Metro Map</text>
+    <rect class="feature" x="1560" y="2630" width="520" height="76"/><text class="small" x="1820" y="2677" text-anchor="middle">QR Ticket Help</text>
+    <rect class="feature" x="1560" y="2740" width="520" height="76"/><text class="small" x="1820" y="2787" text-anchor="middle">Emergency Help</text>
+    <rect class="feature" x="1560" y="2850" width="520" height="76"/><text class="small" x="1820" y="2897" text-anchor="middle">Accessibility / Favorites</text>
+  </g>
+
+  <path class="arrow" d="M1100 201 L1100 240"/><path class="arrow" d="M1100 316 L1100 355"/><path class="arrow" d="M1100 431 L1100 470"/><path class="arrow" d="M1100 562 L1100 605"/><path class="arrow" d="M1100 681 L1100 720"/><path class="arrow" d="M1100 796 L1100 835"/><path class="arrow" d="M1100 911 L1100 960"/>
+  <path class="arrow" d="M1400 1045 L1490 1045"/><text class="no" x="1438" y="1024">No</text><path class="arrow" d="M1705 1005 C1705 390 1370 393 1350 393"/>
+  <path class="arrow" d="M1100 1130 L1100 1195"/><text class="yes" x="1125" y="1172">Yes</text><path class="arrow" d="M1100 1271 L1100 1310"/><path class="arrow" d="M1100 1414 L1100 1455"/><path class="arrow" d="M1100 1547 L1100 1595"/>
+  <path class="arrow" d="M1400 1680 L1490 1680"/><text class="no" x="1438" y="1659">No</text><path class="arrow" d="M1705 1640 C1705 390 1370 393 1350 393"/>
+  <path class="arrow" d="M1100 1765 L1100 1830"/><text class="yes" x="1125" y="1805">Yes</text>
+  <path class="arrow" d="M1100 1918 C1100 1970 250 1965 250 2000"/><path class="arrow" d="M1100 1918 C1100 1970 660 1965 660 2000"/><path class="arrow" d="M1100 1918 C1100 1970 1070 1965 1070 2000"/><path class="arrow" d="M1100 1918 C1100 1970 1480 1965 1480 2000"/><path class="arrow" d="M1100 1918 C1100 1970 1890 1965 1890 2000"/>
+  <path class="arrow" d="M1100 1918 C1100 2145 290 2145 290 2190"/><path class="arrow" d="M290 2266 L290 2300"/><path class="arrow" d="M290 2376 L290 2410"/><path class="arrow" d="M500 2448 L560 2448"/><path class="arrow" d="M770 2266 L770 2300"/><path class="arrow" d="M770 2376 L770 2410"/><path class="arrow" d="M980 2448 L1040 2228"/><path class="arrow" d="M1250 2266 L1250 2300"/><path class="arrow" d="M1250 2376 L1250 2410"/>
+  <path class="arrow" d="M1350 393 C2050 393 1820 2140 1820 2190"/><path class="arrow" d="M1820 2266 L1820 2300"/><path class="arrow" d="M1820 2376 L1820 2410"/><path class="arrow" d="M1820 2486 L1820 2520"/><path class="arrow" d="M1820 2596 L1820 2630"/><path class="arrow" d="M1820 2706 L1820 2740"/><path class="arrow" d="M1820 2816 L1820 2850"/>
+</svg>
